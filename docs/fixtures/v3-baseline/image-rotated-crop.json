@@ -1,0 +1,222 @@
+{
+  "version": 3,
+  "templateId": "typographic-poster",
+  "ratio": "4:5",
+  "copy": {
+    "quote": "山色入春，\n光落在纸上。",
+    "title": "春日手记"
+  },
+  "palette": "paper",
+  "calendar": {
+    "date": "2024-02-29",
+    "edge": "left"
+  },
+  "width": 1080,
+  "height": 1350,
+  "objects": [
+    {
+      "y": 58.802400000000006,
+      "w": 441.71999999999997,
+      "h": 31.92,
+      "rotation": 0,
+      "x": 75.60000000000001,
+      "id": "reading-notes",
+      "name": "刊头",
+      "text": "READING NOTES",
+      "kind": "text",
+      "visible": true,
+      "locked": true,
+      "opacity": 1,
+      "style": {
+        "font": "oswald-bold",
+        "size": 21,
+        "tracking": 2.1,
+        "color": {
+          "role": "text"
+        }
+      },
+      "minSize": 24,
+      "autoFit": true,
+      "align": "left",
+      "vertical": "top",
+      "lineHeight": 1.22,
+      "writingMode": "horizontal",
+      "protection": "furniture",
+      "baselineAnchor": 0.78
+    },
+    {
+      "y": 58.802400000000006,
+      "w": 441.71999999999997,
+      "h": 31.92,
+      "rotation": 0,
+      "x": 562.6800000000001,
+      "id": "poster-index",
+      "name": "索引",
+      "text": "01 / PERSUASION",
+      "kind": "text",
+      "visible": true,
+      "locked": true,
+      "opacity": 1,
+      "style": {
+        "font": "oswald-bold",
+        "size": 21,
+        "tracking": 2.1,
+        "color": {
+          "role": "text"
+        }
+      },
+      "minSize": 24,
+      "autoFit": true,
+      "align": "right",
+      "vertical": "top",
+      "lineHeight": 1.22,
+      "writingMode": "horizontal",
+      "protection": "furniture",
+      "baselineAnchor": 0.78
+    },
+    {
+      "id": "footer-rule",
+      "name": "页脚细线",
+      "kind": "rule",
+      "x": 75.60000000000001,
+      "y": 1221.25,
+      "w": 928.8,
+      "h": 1,
+      "rotation": 0,
+      "visible": true,
+      "opacity": 1,
+      "locked": true,
+      "protection": "furniture",
+      "strokeWidth": 1,
+      "color": {
+        "role": "text"
+      }
+    },
+    {
+      "x": 75.60000000000001,
+      "y": 175.5,
+      "w": 928.8000000000001,
+      "h": 999,
+      "rotation": 0,
+      "id": "quote",
+      "name": "引文",
+      "text": "山色入春，\n光落在纸上。",
+      "kind": "text",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "style": {
+        "font": "source-han-serif-sc-heavy",
+        "size": 112,
+        "tracking": 1.2,
+        "color": {
+          "role": "text"
+        }
+      },
+      "minSize": 24,
+      "autoFit": true,
+      "align": "left",
+      "vertical": "middle",
+      "lineHeight": 1.25,
+      "writingMode": "horizontal",
+      "binding": {
+        "kind": "quote",
+        "partId": "quote"
+      }
+    },
+    {
+      "x": 75.60000000000001,
+      "w": 791.6399999999999,
+      "y": 1250.7399999999998,
+      "h": 44,
+      "rotation": 0,
+      "id": "title",
+      "name": "作品名",
+      "text": "春日手记",
+      "kind": "text",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "style": {
+        "font": "source-han-serif-sc-light",
+        "size": 30,
+        "tracking": 0.75,
+        "color": {
+          "role": "text"
+        }
+      },
+      "minSize": 17,
+      "autoFit": true,
+      "align": "left",
+      "vertical": "bottom",
+      "lineHeight": 1.07,
+      "writingMode": "horizontal",
+      "binding": {
+        "kind": "title"
+      },
+      "baselineAnchor": 0.8445454545454545
+    },
+    {
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "rotation": 27,
+      "x": 284.58,
+      "y": 498.63857142857137,
+      "w": 510.8400000000001,
+      "h": 352.7228571428572,
+      "id": "69a541df-4173-4b67-acc0-73432b2bf34d",
+      "name": "lineform-v3-migration-source.png",
+      "kind": "image",
+      "assetId": "session:a52d0183-33f2-4d11-970d-07a155696955",
+      "fit": "cover",
+      "cropX": 0.32,
+      "cropY": 0.68,
+      "cropZoom": 1.65,
+      "treatment": {
+        "mode": "none"
+      }
+    },
+    {
+      "x": 898.3199999999999,
+      "y": 1261.176,
+      "w": 106.08,
+      "h": 34,
+      "rotation": 0,
+      "id": "watermark",
+      "name": "水印",
+      "text": "LineForm",
+      "kind": "text",
+      "visible": true,
+      "locked": true,
+      "opacity": 1,
+      "style": {
+        "font": "oswald-bold",
+        "size": 25.84,
+        "tracking": 0.8160000000000001,
+        "color": {
+          "role": "text"
+        }
+      },
+      "minSize": 24,
+      "autoFit": false,
+      "align": "right",
+      "vertical": "top",
+      "lineHeight": 1.22,
+      "writingMode": "horizontal",
+      "protection": "watermark",
+      "baselineAnchor": 0.786
+    }
+  ],
+  "quoteOrder": [
+    "quote"
+  ],
+  "ratioEdits": {},
+  "embeddedImages": [
+    {
+      "id": "session:a52d0183-33f2-4d11-970d-07a155696955",
+      "name": "lineform-v3-migration-source.png",
+      "original": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKgAAAB0CAYAAAARt3ngAAADEUlEQVR4nO3dz20TQRiH4XXEnQqQ6CCSC3AbOWwVOSNOiHOq4JA2toCV6ACJCmiAoJUYKVoS4j8z629mnucaO768/Ha98eJhAAAAAAAAAABy2g0b2t/dP235euQ3Pz5s2kzxFxNlu+YNYi32AsLsx1ww1JsSv1ScfdkXPHXLWr4wmTOvabYFFSclOihyiIdQgVpPSvVwcaDipGQXDvGEdlGg1pPSfVhQQhMobQbq8N636fP7TTp5d8mT6c90ZJi5OMRzdJjrOLeI1YISajHXLChHL+ZrjyvJghJqMdcsKCct5tZRW9DOTcEWc02gnZoyhXn48msoSaCdmSoJMxFoJ6bKwkwE2rip0jATgTZqqjzMRKBX9O3mx6s/G39/7DrMRKDBwlw/Zjwy1NbCTAQaMM7148f/RNpqmIlAg4b50nPHZ6G2HmYi0MpMnYSZCDT4ev77e26HHsJMBFpJnMnPr9+HD59umw8zEWjjDpWGmQi0ovU8ZUVrDzMRaGMOjYSZCLQRh8bCTARauUOjYSYCrdSh8TAT9yQRmkAJTaAF/yR5zgX1Y4xnfhSvRs5BO7tLsjYCLRzmsqLLhfVcxo7WcyHQDRYzV6RjZ3EuBHomh/JtCHSjMNMbpnOWdOxwOROBbryYS2ynfIhk7DjOhUCv8An2FF2JuzpbI9Ar3lohwrcJtPN7fqIT6F/CjKn7QIUZW7eBCrMO3QUqzLp0E6gw69R8oMKsW7OBCrMNzQUqzLY0E6gw21R9oMJsW7WBCrMP1QUqzL5UE6gw+xQ+UGH2LWygwiRkoMIkZKDCJGSgwiRkoMIkZKDCJGSgwiRkoMIkZKDCJGSgwiRkoMIkZKDCpOkL9f6LGIp+icK5gS3PEyfhFlSUnGI3XGB/d/907LmoMPs0Pz7sQi+oMAnxRV7rEJ1jcvVAX5pvYZLr8J79qxAdzsntJsK/EtozZ+oiy4KKlFI9+LZjQssWqBWlRAdFzh+fX8CnD3Oh9yJFDvHWtC9zwTfKxd+BW9N2zRtcwdn0EpFY6ze7rAgAAAAAAAAwvOEP1IA5cPjxDOYAAAAASUVORK5CYII="
+    }
+  ]
+}

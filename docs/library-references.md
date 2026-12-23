@@ -1,0 +1,40 @@
+# Lineform design research
+
+These 16 references informed the grids, scale, crops, and rhythm of the starter library. The font pairings in the last column are Lineform interpretations. The linked reference images are outside the bundled library.
+
+| Direction | Reference | What carries into Lineform | Artwork type pairing |
+| --- | --- | --- | --- |
+| Swiss International Typographic Style | [Josef Müller-Brockmann, Tonhalle Zürich concert poster, 1953 (MoMA)](https://www.moma.org/collection/works/6257) | Establish a repeatable left edge for labels, caption and principal block. Let the unused grid cells retain their shape as negative space. | Manrope / Noto Sans SC / Noto Sans JP with small Plex Mono labels |
+| Swiss International Typographic Style | [Armin Hofmann, Giselle (Cooper Hewitt)](https://www.cooperhewitt.org/2018/08/05/aharmonyofcontrasts/) | A high-contrast image need only occupy one zone. Let a strong single axis reconcile it with the type and hold the opposite margin open. | Manrope and Plex Mono. CJK accents use Noto Sans |
+| Swiss International Typographic Style | [Müller-Brockmann, Der Film (MoMA, The Modern Poster)](https://www.moma.org/documents/moma_catalogue_1804_300074240.pdf) | One typographic hierarchy can supply momentum without an image. Preserve a single word sequence while a local change of weight cues a second rhythm. | Manrope and its light weights / Noto Sans SC and JP |
+| Neo-brutalism | [Ariel Palanzone, Brutalistic art series](https://palanzone.studio/portfolio/brutalistic-series) | Separate the loudest color and the largest type from the fine material texture. Use flat fields and a squared-off silhouette with a decisive crop. | Heavy Manrope / Noto Sans plus mono labels |
+| Neo-brutalism | [Studio.Build, BLOK identity](https://www.studio.build/case-studies/blok) | Allow a large block to be both spatial organizer and directional cue. Derive small marks from the same module, with sparse placement. | Heavy Manrope / Noto Sans and Plex Mono |
+| Neo-brutalism | [Experimental Jetset, SMCS A2 program, 2004 (designer archive)](https://www.jetset.nl/archive/smcs-printedmatter) | The poster places a huge acronym alongside a ladder of smaller program information and changes how it reads when folded. Give wide cards a narrow lateral strip where the vertical card uses a horizontal band. | Manrope 750 and Plex Mono |
+| Japanese modernism | [Ikko Tanaka, Nihon Buyo, 1981 (Cooper Hewitt)](https://www.cooperhewitt.org/2015/12/05/do-i-look-simple/) | Assign different functions to each color block on a regular grid. Keep editorial information on a separate edge. | Noto Sans JP and Plex Mono |
+| Japanese modernism | [Yusaku Kamekura, Tokyo Olympics No. 2 (Japan Design Resource Database)](https://designdesigndesign.jp/en/database/01_01/) | A decisive subject crop can read at small size. Reserve the top and bottom register for smaller text rather than overlaying the strongest part of the photograph. | Noto Sans JP and Manrope |
+| Editorial minimalism | [Massimo Vignelli, Unigrid (U.S. National Park Service)](https://www.nps.gov/media/video/view.htm?id=52B05071-DAE0-4F12-AE49-0F6D1D645B6C) | A common modular rhythm can persist across format sizes without forcing the same module count. Give image, reading text, and credits separate bands. | Noto Serif SC / JP and Fraunces for reading with Manrope / Noto Sans for sources |
+| Editorial minimalism | [NPS Informational Folder Program design specifications](https://www.npshistory.com/brochures/unigrid.pdf) | Give the reading column a deliberate line measure. Use a very small index rather than a second headline. Set optional metadata in separate aligned slots. | Noto Serif SC / JP and Fraunces with Plex Mono folios |
+| Bauhaus | [Herbert Bayer, unrealized poster for Bauhaus Exhibition, 1923 (MoMA)](https://www.moma.org/collection/works/220977) | A few basic forms can do the work of illustration. Align type to the structure while giving the mark its own bounded area. | Manrope / Noto Sans with Plex Mono |
+| Bauhaus | [Joost Schmidt, Staatliches Bauhaus Ausstellung, 1923 (MoMA, Word and Image)](https://www.moma.org/documents/moma_catalogue_2753_300299007.pdf) | Use the relation of a few geometric forms and areas of paper to create pace. Keep strong diagonals in a compact mark to preserve the quote's calm reading line. | Noto Sans and Plex Mono |
+| Photographic minimalism | [Roger Fenton, Landscape with Clouds (The Met)](https://www.metmuseum.org/art/collection/search/282040) | Asymmetric balance can arise from a low, narrow land band below a broad atmosphere. Anchor crops so they keep the tonal transition. | Fraunces / Noto Serif for slow text with restrained mono captions |
+| Photographic minimalism | [Hiroshi Sugimoto, Ionian Sea, Santa Cesarea (The Met)](https://www.metmuseum.org/art/collection/search/267267) | A horizon can remain palpable at very low contrast. Place the type on a separate dark or pale field to preserve that subtlety. | Noto Serif / Fraunces and small Manrope / Noto Sans metadata |
+| Technological modernism | [Wim Crouwel, Vormgevers exhibition poster, 1968 (SFMOMA)](https://www.sfmoma.org/artwork/2015.658/) | A single fine rule and recurring increments establish a technical field. Use accurate date numerals and a small calibration motif as scale references. | Plex Mono / Noto Sans with Manrope dates |
+| Technological modernism | [April Greiman, Does It Make Sense?, Design Quarterly 133, 1986 (MoMA)](https://www.moma.org/calendar/galleries/5668) | Let the tone and scale of a support layer carry the digital texture. Keep the reading hierarchy on fewer planes so the editable objects remain easy to decipher. | Plex Mono and Manrope / Noto Sans |
+
+The design translations above are Lineform's observations and inferences. The references shaped the production rules, including the redline template's shared edges, the lateral time rail for wide calendar cards, and the wide/re-stacked layouts for image-led excerpts.
+
+## Authoring conventions
+
+- Horizontal rules use the same content margin as the nearest text column. Photo bounds and type frames are authored independently.
+- The photo crop is defined at each aspect ratio. A landscape-to-portrait transition often changes a lateral panel to a stack. The Blue Margin family, for example, use a narrow photo strip on 4:5 and an image header on 9:16.
+- Main text uses a coordinated reading, grotesk, or technical system. Mixed scripts draw from locally available companions and system glyph fallback. The controls use separate UI typography.
+- Decorative microtext uses independent, editable text layers. Authored example copy has no attributed author, source, or page. Calendar templates accept ISO-style date values.
+
+## Bundled file provenance
+
+Each of the four photographic assets has a collection record, photographer name, dimensions and local thumbnail in `public/library/assets.json`. The Met API records flagged the files as public domain and supplied the master images. The exported WebP images are contrast-preserving, reframed derivatives. Four referenced object IDs are 261941, 301885, 286511 and 291565. [The Met Open Access policy](https://www.metmuseum.org/hubs/open-access), [The Met terms for CC0 files](https://www.metmuseum.org/policies/terms-and-conditions).
+
+The three SVG marks, two transparent cutouts and two texture layers were authored for Lineform and donated under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The SVG authoring script rejects declarations, unknown elements and attributes, and URL dependencies. The app uses these vectors as images.
+
+The font manifest lists the named family, redistribution source, supported primary language, weight range, and local SIL OFL 1.1 text file for each font. The original IBM Plex Mono TrueType file is distributed unchanged. The other files are local WOFF2 faces with included upstream notices. [SIL OFL FAQ on web font distribution](https://openfontlicense.org/ofl-faq/). The editable template data and sample passages are original Lineform work.
+

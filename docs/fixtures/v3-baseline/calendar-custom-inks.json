@@ -1,0 +1,141 @@
+{
+  "version": 3,
+  "templateId": "tear-off-calendar",
+  "ratio": "4:5",
+  "copy": {
+    "quote": "山色入春，\n光落在纸上。",
+    "title": "春日手记"
+  },
+  "palette": "paper",
+  "calendar": {
+    "date": "2024-02-29",
+    "edge": "left"
+  },
+  "width": 1080,
+  "height": 1350,
+  "objects": [
+    {
+      "x": 64.8,
+      "y": 45.900000000000006,
+      "w": 950.3999999999999,
+      "h": 664.2,
+      "rotation": 0,
+      "id": "calendar",
+      "name": "日期组件",
+      "kind": "calendar",
+      "protection": "calendar",
+      "visible": true,
+      "locked": true,
+      "opacity": 1,
+      "inks": {
+        "foreground": {
+          "hex": "#242C65"
+        },
+        "accent": {
+          "hex": "#8D3A31"
+        },
+        "ground": {
+          "role": "background"
+        }
+      }
+    },
+    {
+      "x": 75.60000000000001,
+      "y": 742.5000000000001,
+      "w": 928.8000000000001,
+      "h": 418.49999999999994,
+      "rotation": 0,
+      "id": "quote",
+      "name": "引文",
+      "text": "山色入春，\n光落在纸上。",
+      "kind": "text",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "style": {
+        "font": "source-han-serif-sc-light",
+        "size": 88,
+        "tracking": 1.2,
+        "color": {
+          "role": "text"
+        }
+      },
+      "minSize": 24,
+      "autoFit": true,
+      "align": "left",
+      "vertical": "middle",
+      "lineHeight": 1.25,
+      "writingMode": "horizontal",
+      "binding": {
+        "kind": "quote",
+        "partId": "quote"
+      }
+    },
+    {
+      "x": 345.6,
+      "w": 658.8000000000001,
+      "y": 1245.978,
+      "h": 51.48,
+      "rotation": 0,
+      "id": "title",
+      "name": "作品名",
+      "text": "春日手记",
+      "kind": "text",
+      "visible": true,
+      "locked": false,
+      "opacity": 1,
+      "style": {
+        "font": "source-han-serif-sc-light",
+        "size": 36,
+        "tracking": 0.75,
+        "color": {
+          "role": "text"
+        }
+      },
+      "minSize": 17,
+      "autoFit": true,
+      "align": "right",
+      "vertical": "bottom",
+      "lineHeight": 1.07,
+      "writingMode": "horizontal",
+      "binding": {
+        "kind": "title"
+      },
+      "baselineAnchor": 0.8405594405594405
+    },
+    {
+      "x": 75.60000000000001,
+      "y": 1262.526,
+      "w": 106.08,
+      "h": 34,
+      "rotation": 0,
+      "id": "watermark",
+      "name": "水印",
+      "text": "LineForm",
+      "kind": "text",
+      "visible": true,
+      "locked": true,
+      "opacity": 1,
+      "style": {
+        "font": "oswald-bold",
+        "size": 25.84,
+        "tracking": 0.8160000000000001,
+        "color": {
+          "role": "text"
+        }
+      },
+      "minSize": 24,
+      "autoFit": false,
+      "align": "left",
+      "vertical": "top",
+      "lineHeight": 1.22,
+      "writingMode": "horizontal",
+      "protection": "watermark",
+      "baselineAnchor": 0.786
+    }
+  ],
+  "quoteOrder": [
+    "quote"
+  ],
+  "ratioEdits": {}
+}

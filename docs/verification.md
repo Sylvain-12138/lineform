@@ -1,0 +1,15 @@
+# Browser verification
+
+The first milestone loaded the Redline JSON template with its bundled font, accepted an edited Chinese passage, and downloaded a 1080 × 1350 PNG. The complete studio was exercised in Chromium using Playwright at 1440 × 900 and with touch emulation at 390 × 844 and 320 px wide.
+
+| Workflow | Checks |
+| --- | --- |
+| Passage and fitting | Blank-entry prompt, editable sample, skipped attribution, Han-only Chinese Auto with Japanese override, language-filtered fonts, typed English and Japanese, preserved hard line breaks, and visual inspection of the last fitted line. The overflow case displayed a frame warning and blocked raster output while retaining the last line in editable JSON. |
+| Templates and proportions | Visual review of all 80 authored variants across four formats, both strategies, and five proportions. In-browser catalog filters left the active artboard unchanged. Applying a wide image template reproduced the thumbnail's layout and crop. Undo restored the previous composition, and separate X positions survived switching between three proportions. A calendar date and a shared text-size override also survived ratio changes. |
+| Compound text | Created two focal ranges, dragged the passage and a window edge, changed endpoints by keyboard, and selected emoji and a combined character as whole graphemes. Styled a surrounding range, checked inheritance when deleting the first and later ranges, and reopened a project with unchanged range data. Chromium IME composition and a source insertion remapped the ranges, with one undo for the committed IME edit. |
+| Object editing and guides | Added and replaced a bundled photograph with the same frame and layer index. Exercised direct and layer-list selection, marquee, move, rotate, resize, reorder, hide, lock, undo, and pointer cancellation. Tested equal 100-unit gaps and contrast halos at two zoom levels against light and dark art. |
+| Appearance | Tested black, white, a custom gray after reload, both theme defaults, clean preview with the current surround, and Escape restoring the edit view. |
+| Downloads and projects | Opened actual PNG and JPEG downloads at 1080 × 1350 and 1920 × 1080 and checked the edges, alpha and JPEG white matte. Downloaded a wide photo card after changing its crop, and checked that one undo and redo covered the full slider drag. Reopened downloaded JSON and exported again. Invalid JSON left the open project intact. |
+| Touch-size studio | Entered from the passage form, adjusted the panel by drag, buttons, and keyboard, then used touch gestures to move an object, zoom, and adjust a text range. Saved a native 1080 × 1350 image. Checked the canvas and form with a reduced-height viewport standing in for the on-screen keyboard. At 320 px, the studio had no horizontal page scrolling. |
+
+The checked Chromium sessions reported no uncaught application errors or missing local resources. Touch input and the reduced-height keyboard check used browser emulation. A physical phone, its native keyboard, and Safari's download UI were outside this verification.

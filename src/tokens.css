@@ -1,0 +1,111 @@
+@font-face {
+  font-family: "Lineform UI Inter";
+  src: url("/ui/InterVariable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lineform UI Noto Sans SC";
+  src: url("/ui/NotoSansSC.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Lineform UI Plex Mono";
+  src: url("/ui/IBMPlexMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+.app-shell {
+  --surround: #282828;
+  --shell: #292929;
+  --rail: #303030;
+  --panel: #303030;
+  --floating: #383838;
+  --input: #282828;
+  --border: #464646;
+  --field-border: #555555;
+  --hover: #3c3c3c;
+  --selected: #454545;
+  --active: #4d4d4d;
+  --text: #eaeaea;
+  --muted: #ababab;
+  --disabled: #777777;
+  --primary: #e4e4e4;
+  --primary-text: #202020;
+  --primary-hover: #f2f2f2;
+  --primary-pressed: #c9c9c9;
+  --warning: #e6b450;
+  --error: #f07878;
+  --backdrop: rgb(0 0 0 / .52);
+  --blue: #2979ff;
+  --magenta: #f02d91;
+  --measure-text: #151515;
+
+  --font-ui: "Lineform UI Inter", "Lineform UI Noto Sans SC", "Microsoft YaHei UI", sans-serif;
+  --font-mono: "Lineform UI Plex Mono", "Cascadia Mono", Consolas, monospace;
+  --fs-title: 14px;
+  --fs-ui: 13px;
+  --fs-secondary: 11px;
+  --fs-value: 13px;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --radius-control: 4px;
+  --radius-dialog: 8px;
+  --control: 30px;
+  --row: 32px;
+  --stroke: 1px;
+  --focus-width: 2px;
+  --icon: 16px;
+  --icon-stroke: 1.5px;
+  --ease-control: 140ms;
+  --ease-hover: 100ms;
+  --ease-clear: 80ms;
+  --bar-height: 48px;
+  --strip-height: 36px;
+  --touch: 44px;
+  color-scheme: dark;
+}
+
+.app-shell[data-theme="silver"] {
+  --surround: #d6d6d6;
+  --shell: #eaeaea;
+  --rail: #f0f0f0;
+  --panel: #f3f3f3;
+  --floating: #fafafa;
+  --input: #e9e9e9;
+  --border: #cecece;
+  --field-border: #b9b9b9;
+  --hover: #e7e7e7;
+  --selected: #dedede;
+  --active: #d4d4d4;
+  --text: #252525;
+  --muted: #626262;
+  --disabled: #929292;
+  --primary: #353535;
+  --primary-text: #ffffff;
+  --primary-hover: #242424;
+  --primary-pressed: #454545;
+  --warning: #925e00;
+  --error: #b72929;
+  --backdrop: rgb(0 0 0 / .34);
+  color-scheme: light;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-shell {
+    --ease-control: 0ms;
+    --ease-hover: 0ms;
+    --ease-clear: 0ms;
+  }
+}

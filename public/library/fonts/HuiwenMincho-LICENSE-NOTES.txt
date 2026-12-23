@@ -1,0 +1,15 @@
+汇文明朝体 1.00 授权与来源
+作者为特里王（天王帝廷）。此文件为旧版发行的原始字形。原版公开 Google Drive 文件。
+字体原样保存。发布页文件名为 .otf，文件头实为 TrueType sfnt，故本地扩展名按实际格式保存。
+SHA-256 1ea5d0450c0d034c3e4077f2b533d74fbd1bf1f14d938477389338e64d3d8d9c
+
+作者按源字体 Oradano 明朝的条件发布本字体。可免费用于印刷、显示以及嵌入电子文档和设备，可自由转发、开发新字型，并可随更大的软件套装销售。禁止将独立字体文件当作商品转卖。
+作者当前官网在「免商可修改」一栏列入汇文明朝体，列明全媒体、电商、嵌入式、出版等场景。
+字体内版权栏写有 Public Domain。实际使用范围按上述作者发布声明记录。
+
+作者原发布文章 https://zhuanlan.zhihu.com/p/344103391
+作者最新网站 https://huozi.cool/
+作者授权配置 https://huozi.cool/api/license-config
+原版文件 https://drive.google.com/file/d/15R5sjLsGHEESu_r0iT2-17IIWw0NPOSY/view
+原声明转载 https://ziyouziti.com/mianfeiziti-301.html
+与原字体 GitHub 镜像二进制一致 https://github.com/cntrump/imitation_typeface_fonts/blob/main/%E5%8C%AF%E6%96%87%E6%98%8E%E6%9C%9D%E9%AB%94v1.0.otf

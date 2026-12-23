@@ -1,0 +1,27 @@
+# Dependencies and generated output
+node_modules/
+dist/
+.vite/
+.cache/
+*.tsbuildinfo
+coverage/
+test-results/
+playwright-report/
+*.log
+
+# Local environment
+.env
+.env.*
+*.local
+!.env.example
+!.env.template
+
+# Python tools
+.venv/
+__pycache__/
+*.pyc
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
